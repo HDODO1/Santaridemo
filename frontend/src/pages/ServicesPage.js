@@ -27,6 +27,8 @@ const serviceImages = {
   ivf: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/kp8zkjqd_In%20Vitro%20Fertilization%20%28IVF%29.jpg",
   icsi: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/nk4e19rn_ICSI%20Treatment.jpg",
   iui: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/4ww1uz0w_IUI%20%28Intrauterine%20Insemination%29.jpg",
+  sonography: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/99xy6sdm_Sonography.jpg",
+  laparoscopy: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/ptzhrrha_Laparoscopy.jpg",
   surrogacy: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/3e0trot6_Legal%20Surrogacy%20Coordination.jpeg",
 };
 
