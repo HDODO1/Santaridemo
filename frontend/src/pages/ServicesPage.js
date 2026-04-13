@@ -23,6 +23,13 @@ const iconMap = {
   scale: Scale,
 };
 
+const serviceImages = {
+  ivf: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/kp8zkjqd_In%20Vitro%20Fertilization%20%28IVF%29.jpg",
+  icsi: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/nk4e19rn_ICSI%20Treatment.jpg",
+  iui: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/4ww1uz0w_IUI%20%28Intrauterine%20Insemination%29.jpg",
+  surrogacy: "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/3e0trot6_Legal%20Surrogacy%20Coordination.jpeg",
+};
+
 const colorCycles = [
   { bg: "bg-teal-light/50", icon: "text-teal-dark" },
   { bg: "bg-rose-light/40", icon: "text-rose-dark" },
@@ -72,25 +79,36 @@ export default function ServicesPage() {
                 <div
                   key={service.id}
                   data-testid={`service-card-${service.id}`}
-                  className="service-card bg-white rounded-3xl border border-stone-100 p-8 md:p-10 flex flex-col"
+                  className="service-card bg-white rounded-3xl border border-stone-100 overflow-hidden flex flex-col"
                 >
-                  <div className={`w-14 h-14 ${colors.bg} rounded-2xl flex items-center justify-center mb-6`}>
-                    <IconComp className={`w-7 h-7 ${colors.icon}`} />
+                  {serviceImages[service.id] && (
+                    <div className="h-48 overflow-hidden">
+                      <img
+                        src={serviceImages[service.id]}
+                        alt={service.name}
+                        className="w-full h-full object-cover img-zoom"
+                      />
+                    </div>
+                  )}
+                  <div className="p-8 md:p-10 flex flex-col flex-1">
+                    <div className={`w-14 h-14 ${colors.bg} rounded-2xl flex items-center justify-center mb-6`}>
+                      <IconComp className={`w-7 h-7 ${colors.icon}`} />
+                    </div>
+                    <h3 className="font-serif text-2xl font-medium text-trust mb-3">
+                      {service.name}
+                    </h3>
+                    <p className="font-sans text-gray-500 leading-relaxed mb-4 flex-1">
+                      {isExpanded ? service.description : service.short}
+                    </p>
+                    <button
+                      onClick={() => setExpandedId(isExpanded ? null : service.id)}
+                      data-testid={`service-toggle-${service.id}`}
+                      className="font-sans text-sm font-medium text-trust hover:text-trust-light transition-colors flex items-center gap-1 mt-auto"
+                    >
+                      {isExpanded ? "Show Less" : "Learn More"}
+                      <ArrowRight className={`w-4 h-4 transition-transform ${isExpanded ? "rotate-90" : ""}`} />
+                    </button>
                   </div>
-                  <h3 className="font-serif text-2xl font-medium text-trust mb-3">
-                    {service.name}
-                  </h3>
-                  <p className="font-sans text-gray-500 leading-relaxed mb-4 flex-1">
-                    {isExpanded ? service.description : service.short}
-                  </p>
-                  <button
-                    onClick={() => setExpandedId(isExpanded ? null : service.id)}
-                    data-testid={`service-toggle-${service.id}`}
-                    className="font-sans text-sm font-medium text-trust hover:text-trust-light transition-colors flex items-center gap-1 mt-auto"
-                  >
-                    {isExpanded ? "Show Less" : "Learn More"}
-                    <ArrowRight className={`w-4 h-4 transition-transform ${isExpanded ? "rotate-90" : ""}`} />
-                  </button>
                 </div>
               );
             })}
