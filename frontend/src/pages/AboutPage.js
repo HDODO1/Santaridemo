@@ -1,6 +1,6 @@
 import { Shield, Heart, BookOpen, Scale, Award, CheckCircle } from "lucide-react";
 
-const DOCTOR_IMG = "https://images.unsplash.com/photo-1659353888906-adb3e0041693?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHxmZW1hbGUlMjBkb2N0b3IlMjBzdGV0aG9zY29wZSUyMHNtaWxpbmclMjBwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzYwNjEwNjZ8MA&ixlib=rb-4.1.0&q=85";
+const DOCTOR_IMG = "https://customer-assets.emergentagent.com/job_santati-fertility/artifacts/1k9banlc_dr%20shilpa%20chaurasia%20img.jpeg";
 
 const milestones = [
   { year: "2012", text: "Dr. Shilpa begins her journey in reproductive medicine after completing MD and DGO." },
