@@ -39,11 +39,11 @@ export default function Navbar() {
             <div className="w-10 h-10 rounded-full bg-trust flex items-center justify-center">
               <span className="text-white font-serif text-xl font-bold">S</span>
             </div>
-            <div className="hidden sm:block">
-              <span className="font-serif text-trust text-xl font-semibold tracking-tight">
+            <div>
+              <span className="font-serif text-trust text-lg sm:text-xl font-semibold tracking-tight">
                 Santati
               </span>
-              <span className="block text-[10px] tracking-[0.15em] uppercase text-trust/60 font-sans -mt-0.5">
+              <span className="block text-[8px] sm:text-[10px] tracking-[0.12em] sm:tracking-[0.15em] uppercase text-trust/60 font-sans -mt-0.5">
                 Fertility & Woman Care
               </span>
             </div>
