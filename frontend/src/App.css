@@ -1,34 +1,104 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Santati Fertility - Global Styles */
+
+/* Hero overlay */
+.hero-overlay {
+    background: linear-gradient(135deg, rgba(26, 35, 126, 0.85) 0%, rgba(26, 35, 126, 0.6) 50%, rgba(244, 143, 177, 0.3) 100%);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Glass effect for navbar */
+.glass-nav {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    background: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid rgba(245, 245, 244, 0.8);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.glass-nav-scrolled {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
 
-.App-link {
-    color: #61dafb;
+/* Stats ribbon */
+.stats-ribbon {
+    background: linear-gradient(135deg, #1A237E 0%, #283593 100%);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Review card soft bg */
+.review-bg {
+    background: linear-gradient(180deg, #FFF5F7 0%, #FFFFFF 100%);
+}
+
+/* Service card hover */
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(26, 35, 126, 0.08);
+}
+
+/* Floating appointment button */
+.floating-cta {
+    animation: pulse-soft 2.5s ease-in-out infinite;
+}
+
+@keyframes pulse-soft {
+    0%, 100% { box-shadow: 0 4px 20px rgba(26, 35, 126, 0.3); }
+    50% { box-shadow: 0 4px 30px rgba(26, 35, 126, 0.5); }
+}
+
+/* Image hover zoom */
+.img-zoom {
+    transition: transform 0.5s ease;
+}
+.img-zoom:hover {
+    transform: scale(1.05);
+}
+
+/* Section reveal animation */
+.reveal {
+    opacity: 0;
+    animation: fade-in-up 0.6s ease-out forwards;
+}
+
+@keyframes fade-in-up {
+    0% { opacity: 0; transform: translateY(24px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Tab underline active */
+.tab-active {
+    position: relative;
+}
+.tab-active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #1A237E;
+    border-radius: 1px;
+}
+
+/* Mobile menu animation */
+.mobile-menu-enter {
+    animation: slide-down 0.3s ease-out;
+}
+
+@keyframes slide-down {
+    0% { opacity: 0; transform: translateY(-10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Smooth link transitions */
+a {
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+/* Map container */
+.map-container iframe {
+    border-radius: 16px;
 }
