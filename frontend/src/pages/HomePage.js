@@ -116,7 +116,7 @@ export default function HomePage() {
             {[
               { icon: Award, value: "80%", label: "Success Rate" },
               { icon: Clock, value: "14+", label: "Years Experience" },
-              { icon: MapPin, value: "3", label: "Locations in Raipur" },
+              { icon: MapPin, value: "4.9", label: "Google Rating" },
               { icon: Users, value: "10,000+", label: "Happy Families" },
             ].map((stat, i) => (
               <div key={i} className="text-center" data-testid={`stat-${i}`}>
@@ -183,7 +183,7 @@ export default function HomePage() {
                   <Star key={s} className="w-5 h-5 text-yellow-400 fill-yellow-400" />
                 ))}
               </div>
-              <span className="font-sans text-gray-600 text-sm">4.9/5 from 218+ reviews</span>
+              <span className="font-sans text-gray-600 text-sm">4.9/5 from 212+ reviews</span>
             </div>
           </div>
 

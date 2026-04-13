@@ -129,31 +129,14 @@ REVIEWS = [
 
 CLINIC_LOCATIONS = [
     {
-        "name": "Shankar Nagar (24/7)",
-        "address": "Opposite State Guest House, Bharat Mata Chowk, Shankar Nagar, Raipur, Chhattisgarh 492007",
-        "hours": "Open 24 Hours, 7 Days a Week",
+        "name": "Shankar Nagar",
+        "address": "Bharat Mata Chowk, Main Rd, Opposite State Guest House, Shankar Nagar, Raipur, Chhattisgarh 492001",
+        "hours": "Mon-Sat: 9 AM - 8 PM, Sun: 10 AM - 12 PM",
         "phone": "+917471168310",
-        "map_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.982!2d81.6296!3d21.2514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28dde0e0c0e0e1%3A0x0!2sShankar+Nagar+Raipur!5e0!3m2!1sen!2sin!4v1",
+        "map_embed": "https://maps.google.com/maps?q=Dr+Shilpa+Pawar+chaurasia+Shankar+Nagar+Raipur+Chhattisgarh&output=embed",
+        "directions_url": "https://maps.app.goo.gl/uW3nqFFcYBqivNcs7",
         "wheelchair_access": True,
         "parking": True
-    },
-    {
-        "name": "Raipura",
-        "address": "Near Main Road, Raipura, Raipur, Chhattisgarh 492001",
-        "hours": "Mon - Sat: 9:00 AM - 8:00 PM",
-        "phone": "+917471168310",
-        "map_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.982!2d81.6396!3d21.2414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28dde0e0c0e0e1%3A0x0!2sRaipura+Raipur!5e0!3m2!1sen!2sin!4v1",
-        "wheelchair_access": True,
-        "parking": True
-    },
-    {
-        "name": "Civil Lines",
-        "address": "Near State Guest House, Civil Lines, Raipur, Chhattisgarh 492001",
-        "hours": "Mon - Sat: 10:00 AM - 7:00 PM",
-        "phone": "+917471168310",
-        "map_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.982!2d81.6296!3d21.2514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28dde0e0c0e0e1%3A0x0!2sCivil+Lines+Raipur!5e0!3m2!1sen!2sin!4v1",
-        "wheelchair_access": True,
-        "parking": False
     }
 ]
 
@@ -245,11 +228,11 @@ async def get_clinic_info():
         "experience_years": 14,
         "success_rate": 80,
         "rating": 4.9,
-        "total_reviews": 218,
+        "total_reviews": 212,
         "phone": "+917471168310",
         "email": "Himanshudodani77@gmail.com",
         "whatsapp": "+917471168310",
-        "locations_count": 3
+        "locations_count": 1
     }
 
 app.include_router(api_router)
