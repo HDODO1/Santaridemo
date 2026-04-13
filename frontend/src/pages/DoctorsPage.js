@@ -42,6 +42,15 @@ const specializations = [
 export default function DoctorsPage() {
   return (
     <main data-testid="doctors-page" className="pt-20">
+      {/* Tagline Banner */}
+      <section className="bg-[#2D3E8B] py-4">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 text-center">
+          <p className="text-white text-base sm:text-lg md:text-xl font-medium" style={{ fontFamily: "'Poppins', sans-serif" }}>
+            Your Journey To Motherhood Starts Here 💙
+          </p>
+        </div>
+      </section>
+
       {/* Hero Profile */}
       <section className="py-24 md:py-32 bg-stone-50">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
